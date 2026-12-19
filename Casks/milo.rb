@@ -7,11 +7,6 @@ cask "milo" do
   desc "Markdown and LaTeX note-taking editor"
   homepage "https://github.com/ithun-y-ittesaf/milo"
 
-  livecheck do
-    url :url
-    strategy :github_releases
-  end
-
   app "Milo.app"
 
   # Milo is not notarized by Apple yet, so macOS would refuse to open it.
