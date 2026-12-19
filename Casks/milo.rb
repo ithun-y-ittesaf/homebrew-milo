@@ -10,8 +10,8 @@ cask "milo" do
   app "Milo.app"
 
   # Milo is not notarized by Apple yet, so macOS would refuse to open it.
-  postflight do
-    system_command "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "#{appdir}/Milo.app"]
+  postflight_steps do
+    run "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "{{appdir}}/Milo.app"]
   end
 
   zap trash: [
