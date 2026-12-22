@@ -1,6 +1,6 @@
 cask "milo" do
-  version "0.2.0"
-  sha256 "795e09f015812dedd0bba96fdfb0a1dcbe6678767264465a24243fe69100a931"
+  version "0.3.0"
+  sha256 "6c5273134c760429d1ca842a5140cba47459a3b01ffbeba1a172089763ab16b0"
 
   url "https://github.com/ithun-y-ittesaf/milo/releases/download/v#{version}/Milo_#{version}_universal.dmg"
   name "Milo"
